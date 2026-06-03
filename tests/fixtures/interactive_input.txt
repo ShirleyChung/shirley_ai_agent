@@ -1,0 +1,9 @@
+status
+hello
+history
+name Shirley
+hi again
+history
+reset
+history
+exit
